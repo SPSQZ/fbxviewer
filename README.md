@@ -1,15 +1,15 @@
-# 🎬 fbsviewer — Fast FBX Animation & Batch Viewer
+# 🎬 fbxviewer — Fast FBX Animation & Batch Viewer
 
 > **Stop waiting for Unreal Engine or Blender just to check an animation.**  
-> `fbsviewer` lets you open entire folders of `.fbx` files, flip through them with arrow keys, and inspect **full skeletal & mesh animations** instantly.
+> `fbxviewer` lets you open entire folders of `.fbx` files, flip through them with arrow keys, and inspect **full skeletal & mesh animations** instantly.
 
 ---
 
-## ✨ Why `fbsviewer`?
+## ✨ Why `fbxviewer`?
 
 Most default `.fbx` viewers only display a static bind pose (or show nothing at all on animation-only exports), while importing dozens of `.fbx` clips into Unreal Engine or Blender takes minutes just to preview them.
 
-`fbsviewer` solves this with:
+`fbxviewer` solves this with:
 
 - **⚡ Instant Batch Browsing** — Load a whole folder once (or double-click one `.fbx`) and step through every `.fbx` file with `←` / `→` or `↑` / `↓`.
 - **🦴 Animation-Only Rig Support** — Files without meshes (e.g., Mixamo *Without Skin* or Unreal animation exports) automatically render a 3D animated skeleton + joint markers instead of a blank screen.
@@ -96,7 +96,7 @@ Now, double-clicking any `.fbx` file opens it straight into its animation with e
 ## 🗂️ Repository Structure
 
 ```text
-fbsviewer/
+fbxviewer/
 ├── index.html                  # Viewer UI shell
 ├── src/
 │   ├── viewer.js               # Three.js FBXLoader engine, playlist, bone retargeting
